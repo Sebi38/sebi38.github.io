@@ -1,7 +1,8 @@
 import { FALL25_STATS } from './fall2025.js';
 import { SPRING26_STATS, SPRING26_JOURNAL } from './spring2026.js';
 import { FALL26_STATS, FALL26_JOURNAL, FALL26_NOV_STATS, FALL26_NOV_JOURNAL,
-         FALL26_DEC_STATS, FALL26_DEC_JOURNAL } from './fall2026.js';
+         FALL26_DEC_STATS, FALL26_DEC_JOURNAL,
+         FALL26_DEC2_STATS, FALL26_DEC2_JOURNAL } from './fall2026.js';
 import { SPRING27_STATS, SPRING27_JOURNAL } from './spring2027.js';
 
 // ─────────────────────────────────────────────────────────────────────────────
@@ -33,6 +34,8 @@ export const SEED_BATCHES = [
   { key: "fall26-nov-j", node: "journal", rows: FALL26_NOV_JOURNAL },
   { key: "fall26-dec",   node: "stats",   rows: FALL26_DEC_STATS },
   { key: "fall26-dec-j", node: "journal", rows: FALL26_DEC_JOURNAL },
+  { key: "fall26-dec2",   node: "stats",   rows: FALL26_DEC2_STATS },
+  { key: "fall26-dec2-j", node: "journal", rows: FALL26_DEC2_JOURNAL },
 ];
 
 // Display seasons, oldest first. `prefixes` lists the row-id prefixes that

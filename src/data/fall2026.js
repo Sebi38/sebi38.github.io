@@ -99,3 +99,26 @@ export const FALL26_DEC_JOURNAL = dec.map(([n, date, opponent, v, kickoff]) => (
   position: "CB", wentWell: "", toImprove: "", rating: 5, freeform: "", statId: `fa26-${n}`,
   fieldName: v.fieldName, address: v.address, kickoff, tag: "",
 }));
+
+// MLS NEXT Fest consolation/showcase game, Thu 10 Dec 2026. TeamSnap posted it
+// after the "fall26-dec" batch had already been seeded, so it goes in under its
+// own seed key ("fall26-dec2"). Source: TeamSnap update of 9 Dec. Kickoff is
+// Arizona time (MST); arrival 10:40 AM. Opponent was still TBD in TeamSnap —
+// edit it on the site once it's known.
+const SCOTTSDALE_F10 = { fieldName: "Scottsdale Sports Complex – Field 10",
+                         address: "8081 E Princess Dr, Scottsdale, AZ 85255" };
+const dec2 = [
+  ["24", "2026-12-10", "Consolation game (opponent TBD)", SCOTTSDALE_F10, "11:40 AM"],
+];
+
+export const FALL26_DEC2_STATS = dec2.map(([n, date, opponent, v, kickoff]) => ({
+  id: `fa26-${n}`, date, opponent, position: "CB", minutes: 0, goals: 0, assists: 0, shots: 0,
+  sot: 0, passes: 0, tackles: 0, result: "—", notes: novNotes(v, kickoff),
+  fieldName: v.fieldName, address: v.address, kickoff, tag: "",
+}));
+
+export const FALL26_DEC2_JOURNAL = dec2.map(([n, date, opponent, v, kickoff]) => ({
+  id: `faj26-${n}`, date, opponent, location: novNotes(v, kickoff), surface: "grass",
+  position: "CB", wentWell: "", toImprove: "", rating: 5, freeform: "", statId: `fa26-${n}`,
+  fieldName: v.fieldName, address: v.address, kickoff, tag: "",
+}));
